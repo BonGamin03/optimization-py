@@ -1,0 +1,157 @@
+[
+    {
+        "params": {
+            "learning_rate": 0.1,
+            "tol": 1e-06,
+            "max_iter": 500,
+            "x0": [
+                -23.13,
+                -17.83
+            ]
+        },
+        "gradient_descent": {
+            "x_min": [
+                -0.3333296792548043,
+                -0.3333296792548043
+            ],
+            "f_min": 1.540251357118342,
+            "num_iter": 70,
+            "converged": true,
+            "time_seconds": 0.005095005035400391
+        },
+        "newton": {
+            "x_min": [
+                -0.33333333481192545,
+                -0.33333333206313265
+            ],
+            "f_min": 1.540251357097776,
+            "num_iter": 27,
+            "converged": true,
+            "time_seconds": 0.010235071182250977
+        }
+    },
+    {
+        "params": {
+            "learning_rate": 0.2,
+            "tol": 1e-05,
+            "max_iter": 600,
+            "x0": [
+                15.8,
+                -15.8
+            ]
+        },
+        "gradient_descent": {
+            "x_min": [
+                -0.3333210860599676,
+                -0.3333210860599676
+            ],
+            "f_min": 1.540251357328808,
+            "num_iter": 30,
+            "converged": true,
+            "time_seconds": 0.0004968643188476562
+        },
+        "newton": {
+            "x_min": [
+                -0.33333080685121147,
+                -0.33333840548425764
+            ],
+            "f_min": 1.5402513571076826,
+            "num_iter": 19,
+            "converged": true,
+            "time_seconds": 0.0007991790771484375
+        }
+    },
+    {
+        "params": {
+            "learning_rate": 0.05,
+            "tol": 1e-07,
+            "max_iter": 800,
+            "x0": [
+                -20,
+                16.41
+            ]
+        },
+        "gradient_descent": {
+            "x_min": [
+                -0.33333253076582203,
+                -0.33333253076582203
+            ],
+            "f_min": 1.5402513570987681,
+            "num_iter": 162,
+            "converged": true,
+            "time_seconds": 0.0024781227111816406
+        },
+        "newton": {
+            "x_min": [
+                -0.3333333335496049,
+                -0.33333333322521663
+            ],
+            "f_min": 1.540251357097776,
+            "num_iter": 24,
+            "converged": true,
+            "time_seconds": 0.0009789466857910156
+        }
+    },
+    {
+        "params": {
+            "learning_rate": 0.3,
+            "tol": 1e-06,
+            "max_iter": 1000,
+            "x0": [
+                30,
+                30
+            ]
+        },
+        "gradient_descent": {
+            "x_min": [
+                -0.3333328206425312,
+                -0.3333328206425312
+            ],
+            "f_min": 1.5402513570981808,
+            "num_iter": 24,
+            "converged": true,
+            "time_seconds": 0.00038909912109375
+        },
+        "newton": {
+            "x_min": [
+                30.0,
+                29.0
+            ],
+            "f_min": 4.2012104037905144e+25,
+            "num_iter": 1,
+            "converged": false,
+            "time_seconds": 9.894371032714844e-05
+        }
+    },
+    {
+        "params": {
+            "learning_rate": 0.15,
+            "tol": 1e-08,
+            "max_iter": 700,
+            "x0": [
+                0,
+                46
+            ]
+        },
+        "gradient_descent": {
+            "x_min": [
+                -0.333333311180259,
+                -0.333333311180259
+            ],
+            "f_min": 1.5402513570977767,
+            "num_iter": 65,
+            "converged": true,
+            "time_seconds": 0.0010361671447753906
+        },
+        "newton": {
+            "x_min": [
+                0.0,
+                46.0
+            ],
+            "f_min": 9.496119420602448e+19,
+            "num_iter": 0,
+            "converged": false,
+            "time_seconds": 5.412101745605469e-05
+        }
+    }
+]

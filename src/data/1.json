@@ -1,0 +1,32 @@
+[
+    {
+        "learning_rate": 0.05,
+        "tol": 1e-8,
+        "max_iter": 500,
+        "x0": [-0.5, -0.5]
+    },
+    {
+        "learning_rate": 0.1,
+        "tol": 1e-8,
+        "max_iter": 500,
+        "x0": [-0.2, -0.2]
+    },
+    {
+        "learning_rate": 0.2,
+        "tol": 1e-8,
+        "max_iter": 500,
+        "x0": [0, 0]
+    },
+    {
+        "learning_rate": 0.1,
+        "tol": 1e-6,
+        "max_iter": 500,
+        "x0": [-0.3, -0.2]
+    },
+    {
+        "learning_rate": 0.05,
+        "tol": 1e-7,
+        "max_iter": 500,
+        "x0": [1, 2]
+    }
+]
